@@ -1,0 +1,60 @@
+.car-animation-container {
+  position: fixed;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 25;
+  width: 200px;
+  max-width: 80vw;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 0.8;
+  }
+}
+
+.location-label {
+  font-family: 'DepartureMono', monospace;
+  font-size: clamp(0.7rem, 1.2vw, 0.9rem);
+  color: rgba(255, 255, 255, 0.7);
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.arrow {
+  position: absolute;
+  font-family: 'DepartureMono', monospace;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+  transition: none;
+  line-height: 1;
+}
+
+.me-label {
+  position: absolute;
+  top: 60%;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.2);
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .car-animation-container {
+    width: 160px;
+  }
+
+  .arrow {
+    font-size: 1rem;
+  }
+}

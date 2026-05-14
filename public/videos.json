@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "title": "bangers",
+      "videos": [
+        {
+          "id": "banger1",
+          "title": "colorado",
+          "youtubeUrl": "https://youtu.be/6koUFPeTO6M",
+          "youtubeId": "6koUFPeTO6M",
+          "thumbnail": "https://img.youtube.com/vi/6koUFPeTO6M/maxresdefault.jpg"
+        },
+        {
+          "id": "banger2",
+          "title": "climb",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3sV70tVyEzA",
+          "youtubeId": "3sV70tVyEzA",
+          "thumbnail": "https://img.youtube.com/vi/3sV70tVyEzA/maxresdefault.jpg"
+        },
+        {
+          "id": "banger3",
+          "title": "frolf",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NBz4gt_qNgc",
+          "youtubeId": "NBz4gt_qNgc",
+          "thumbnail": "https://img.youtube.com/vi/NBz4gt_qNgc/maxresdefault.jpg"
+        }
+      ]
+    },
+    {
+      "title": "less cool, but fun",
+      "videos": [
+        {
+          "id": "fun5",
+          "title": "just how it was drawn up",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IQ6DdWuJ6QA",
+          "youtubeId": "IQ6DdWuJ6QA",
+          "thumbnail": "https://img.youtube.com/vi/IQ6DdWuJ6QA/maxresdefault.jpg"
+        },
+        {
+          "id": "fun2",
+          "title": "it's all about love",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v_VomWNTxvA",
+          "youtubeId": "v_VomWNTxvA",
+          "thumbnail": "https://img.youtube.com/vi/v_VomWNTxvA/maxresdefault.jpg"
+        },
+        {
+          "id": "fun1",
+          "title": "one day",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ubrCn1utPzU",
+          "youtubeId": "ubrCn1utPzU",
+          "thumbnail": "https://img.youtube.com/vi/ubrCn1utPzU/maxresdefault.jpg"
+        },
+        {
+          "id": "fun4",
+          "title": "rest notes",
+          "youtubeUrl": "https://www.youtube.com/watch?v=C6es6bbcGeM",
+          "youtubeId": "C6es6bbcGeM",
+          "thumbnail": "https://img.youtube.com/vi/C6es6bbcGeM/hqdefault.jpg"
+        },
+        {
+          "id": "fun3",
+          "title": "remembering",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aP3_GvxQ64U",
+          "youtubeId": "aP3_GvxQ64U",
+          "thumbnail": "https://img.youtube.com/vi/aP3_GvxQ64U/maxresdefault.jpg"
+        }
+      ]
+    }
+  ]
+}

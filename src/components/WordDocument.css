@@ -1,0 +1,95 @@
+.word-document {
+  position: absolute;
+  width: 600px;
+  max-width: 90vw;
+  height: 400px;
+  max-height: 80vh;
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  z-index: 50;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.window-header {
+  height: 36px;
+  background: rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  cursor: move;
+  user-select: none;
+}
+
+.window-title {
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'DepartureMono', monospace;
+  font-size: 13px;
+  font-weight: normal;
+  text-transform: lowercase;
+  letter-spacing: -0.5px;
+}
+
+.window-close {
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  font-weight: 300;
+}
+
+.window-close:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.document-body {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.document-text {
+  font-family: 'DepartureMono', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+  padding: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Custom scrollbar for modern look */
+.document-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.document-body::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.document-body::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.document-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
