@@ -19,17 +19,15 @@ interface DesktopFile {
 }
 
 function App() {
-  const [overlayOpacity, setOverlayOpacity] = useState(0.5)
-  const [menuOpen, setMenuOpen] = useState(false)
-  const [effectMode, setEffectMode] = useState<'grain' | 'noise'>('grain')
-  const [noiseOpacity, setNoiseOpacity] = useState(0.12)
-  const [noiseSpeed, setNoiseSpeed] = useState(5) // seconds per movement cycle
+  const [overlayOpacity] = useState(0.5)
+  const [effectMode] = useState<'grain' | 'noise'>('grain')
+  const [noiseOpacity] = useState(0.12)
+  const [noiseSpeed] = useState(5) // seconds per movement cycle
   const [openDocument, setOpenDocument] = useState<string | null>(null)
   const [desktopFiles, setDesktopFiles] = useState<DesktopFile[]>([])
   const [fileContents, setFileContents] = useState<Record<string, string>>({})
-  const [showTitle, setShowTitle] = useState(true)
 
-  const [grainParams, setGrainParams] = useState({
+  const [grainParams] = useState({
     animate: true,
     patternWidth: 250,
     patternHeight: 260,
@@ -103,10 +101,6 @@ function App() {
       }, 10)
     }
   }, [grainParams, effectMode])
-
-  const updateGrainParam = (param: string, value: number | boolean) => {
-    setGrainParams(prev => ({ ...prev, [param]: value }))
-  }
 
   return (
     <div className="video-container">
